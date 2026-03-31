@@ -1,3 +1,25 @@
+"""
+Detailed explanation of this script
+
+Goal:
+- Create TF-IDF features from text using TfidfVectorizer.
+
+Line-by-line flow:
+1) Import pandas and TfidfVectorizer.
+2) Build DataFrame containing sample text sentences.
+3) Print original text DataFrame.
+4) Create TfidfVectorizer instance.
+5) Fit and transform Text column into sparse TF-IDF matrix.
+6) Convert sparse matrix to dense DataFrame using learned vocabulary names.
+7) Print TF-IDF representation.
+
+Input:
+- Hardcoded text samples.
+
+Output:
+- DataFrame where columns are terms and values are TF-IDF weights.
+"""
+
 import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 

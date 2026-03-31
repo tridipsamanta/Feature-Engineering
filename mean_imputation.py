@@ -1,3 +1,26 @@
+"""
+Detailed explanation of this script
+
+Goal:
+- Fill missing numeric values using mean imputation.
+
+Line-by-line flow:
+1) Import pandas, numpy, and SimpleImputer.
+2) Create sample dataset with missing values in Age and Testscore.
+3) Build DataFrame and print original table.
+4) Create SimpleImputer with strategy='mean'.
+5) Fit imputer on numeric columns Age and Testscore, then transform them.
+6) Wrap transformed output into a temporary DataFrame.
+7) Replace original Age and Testscore with imputed values.
+8) Print DataFrame after mean imputation.
+
+Input:
+- Hardcoded demo data with NaN values.
+
+Output:
+- DataFrame where numeric missing values are replaced by column means.
+"""
+
 import pandas as pd
 import numpy as np
 from sklearn.impute import SimpleImputer

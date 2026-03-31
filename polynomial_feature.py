@@ -1,3 +1,28 @@
+"""
+Detailed explanation of this script
+
+Goal:
+- Demonstrate PolynomialFeatures API usage with a minimal degree setting.
+
+Line-by-line flow:
+1) Import pandas and PolynomialFeatures.
+2) Create DataFrame with X1 and X2.
+3) Print original data.
+4) Configure PolynomialFeatures with degree=0 and include_bias=False.
+5) Fit and transform input data.
+6) Get output feature names.
+7) Build and print DataFrame from transformed output.
+
+Note:
+- With degree=0 and include_bias=False, output may contain no generated features.
+
+Input:
+- Hardcoded values.
+
+Output:
+- Demonstrates how changing polynomial degree affects generated features.
+"""
+
 import pandas as pd
 
 from sklearn.preprocessing import PolynomialFeatures

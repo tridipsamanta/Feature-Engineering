@@ -1,3 +1,25 @@
+"""
+Detailed explanation of this script
+
+Goal:
+- Convert text sentences to Bag-of-Words vectors using CountVectorizer.
+
+Line-by-line flow:
+1) Import pandas and CountVectorizer.
+2) Create DataFrame with Text corpus.
+3) Print original DataFrame.
+4) Initialize CountVectorizer.
+5) Fit on text and transform corpus into sparse term-frequency matrix.
+6) Convert sparse matrix to dense DataFrame with term names as columns.
+7) Print Bag-of-Words feature table.
+
+Input:
+- Hardcoded corpus of sentences.
+
+Output:
+- Numeric term-frequency table for each sentence.
+"""
+
 import pandas as pd
 from sklearn.feature_extraction.text import CountVectorizer
 

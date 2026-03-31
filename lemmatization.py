@@ -1,3 +1,33 @@
+"""
+Detailed explanation of this script
+
+Goal:
+- Normalize words to lemma forms using NLTK WordNetLemmatizer.
+
+Line-by-line flow:
+1) Import pandas for table handling.
+2) Import WordNetLemmatizer and word_tokenize from NLTK.
+3) Import nltk module for dataset downloads.
+4) Download required tokenization and lexical resources.
+5) Create sample DataFrame with Text sentences.
+6) Print original text data.
+7) Initialize lemmatizer.
+8) Define lemmatize_text function:
+    - Lowercase sentence.
+    - Tokenize into words.
+    - Keep alphabetic tokens only.
+    - Lemmatize each token.
+    - Join tokens back to normalized sentence.
+9) Apply function to Text column and save as Lemmatized_Text.
+10) Print original and lemmatized columns.
+
+Input:
+- Hardcoded sample sentences.
+
+Output:
+- DataFrame with original text and corresponding lemmatized text.
+"""
+
 import pandas as pd
 from nltk.stem import WordNetLemmatizer
 from nltk.tokenize import word_tokenize

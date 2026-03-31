@@ -1,3 +1,26 @@
+"""
+Detailed explanation of this script
+
+Goal:
+- Fill missing numeric values using median imputation.
+
+Line-by-line flow:
+1) Import pandas, numpy, and SimpleImputer.
+2) Create sample data with missing values.
+3) Build DataFrame and print original data.
+4) Initialize SimpleImputer with strategy='median'.
+5) Fit and transform Age and Testscore columns.
+6) Build temporary DataFrame from transformed values.
+7) Assign imputed values back to original DataFrame columns.
+8) Print final DataFrame after median imputation.
+
+Input:
+- Embedded sample dataset.
+
+Output:
+- DataFrame with NaN in numeric columns replaced by medians.
+"""
+
 import pandas as pd
 import numpy as np
 
